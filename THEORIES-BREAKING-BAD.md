@@ -62,7 +62,7 @@ Mais revenons donc à *Marie Schrader*. Il existe une idée selon laquelle elle 
 Alors que ces deux là sont assez justes. *Walter* et *Marie* ont des tendances plus destructrices et alors que *Walter* met le feu à la voiture d'un type qui lui a piqué sa place, *Marie* vole des chaussures dans un magasin à une vendeuse plus que désagréable. 
 C'est donc une façon de répondre  de manière illégale et de s'adonner à une vengeance personnelle.
 
->[!VIDEO](https://www.youtube.com/watch?v=2-VzSXMWatc)
+>[!Marie Gets Caught Stealing | Breaking Bad](https://www.youtube.com/watch?v=2-VzSXMWatc)
 
  
 MAIS CE N'EST PAS TOUT 
