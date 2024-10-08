@@ -1,18 +1,8 @@
 # LES THEORIES SUR LA SERIE BREAKING BAD 
 
-Aujourd'hui, je souhaite vous parler d'un célèbre personnage de la série culte *Breaking Bad* et des théories lié à cette série . Un personnage qui prend l'urgence de vivre la vie qu'il veut malgré le peu de temps devant lui. Comme il le dit à la fin du 1er épisode de la série : 
-
-> "Je suis éveillé."
+Aujourd'hui, je souhaite vous parler de la série culte *Breaking Bad* et des théories lié à cette série. Des théories qui ont été partagés sur des forums tels que reddit, 4chan... et qui n'ont jamais été confirmé par les réalisateurs.
 
 ![Walter White](https://static.wikia.nocookie.net/villains-fr/images/0/0c/Bryan-cranston-breaking-bad-walter-white-jacket.jpg/revision/latest?cb=20210126125345&path-prefix=fr)
-
-Cet éveil apparaît grâce à l'apparition de son cancer. C'est à partir de ce moment que cet honnête père de famille va décider de prendre sa vie en main et de ne plus laisser personne dicter sa vie. En effet, sa vie banale et répétitive fait de lui un homme passif qui subit :
-
-- Non épanoui dans son travail,
-- Difficulté économique,
-- Enfant non désiré.
-
-Cet éveil est donc une **révélation**. Le personnage prend enfin conscience, après tant d'années, de ses capacités. Il a le pouvoir de changer sa vie. 
 
 ## PREMIERE THEORIE : La voiture de Walter White comme symbole
 
@@ -34,9 +24,15 @@ Tout au long de la série, Walter White laisse une grosse quantité de victimes 
 
 *Krazy-8* est la première victime de Walter White. Toutefois, il était captif dans la cave de *Jesse*, et *Walt* s'occupait de le nourrir, lui préparant des sandwichs confiture-beurre de cacahuètes. Quoi qu'il en soit, *Krazy-8* préférait ses sandwichs sans croûte. Et bien sûr, deux saisons plus tard, on peut voir *Walter* couper la croûte de ses sandwichs.
 
+`https://www.reddit.com/r/breakingbad/comments/6md11a/does_walt_cut_the_crusts_off_his_sandwiches_as_a/`
+
+![Walter jette la moitié du sandwich en coupant les croûtes.](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fbdlgvd1saez71.png%3Fwidth%3D1080%26crop%3Dsmart%26auto%3Dwebp%26s%3D6cac12422c63e292646806ebefc64b95644813c3)
+
 ### Mike Ehrmantraut
 
 Pour notre plus grand désarroi, *Walter* descend *Mike* dans la saison 5. Alors qu'il buvait jusque-là son whisky pur, il décide ensuite de le boire avec des glaçons, comme *Mike* avait l'habitude de le boire. 
+
+`https://www.reddit.com/r/TVDetails/comments/8lq6br/while_rewatching_breaking_bad_i_noticed_that/?tl=fr&rdt=58756`
 
 ### Gustavo Fring
 
@@ -48,14 +44,21 @@ Si l'on s'attarde un peu plus sur les deux scènes, on constate que Gus met la s
 
 ![Comparaison 2 scènes](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1-wdd-sBFsGFdjvu-fRsnRC4ws9g_FacXlyaSrbWRSJyB7GUbpZDOTUDPrPVj8k4w1U&usqp=CAU)
 
-## TROISIEME THEORIE : La Kleptomanie de Marie 
+## TROISIEME THEORIE : Marie Schrader, le mirroir de Walter White 
 
-En effet, à certains moments de la série, Marie a un problème de Kleptomanie. 
-#### Pourquoi ?? 
-Qu'est ce que ça apporte au récit ? Premièrement, ça nous dépeint avec justesse l'être humain en nous montrant que personne n'est totalement bon ou mauvais.
+A certains moments de la série, Marie a un problème de Kleptomanie. 
+Pourquoi ?
+Qu'est ce que ça apporte au récit ?
+
+### Le comportement humain en général 
+
+Premièrement, ça nous dépeint avec justesse l'être humain en nous montrant que personne n'est totalement bon ou mauvais.
 Ainsi si *Walter* "break bad", c'est aussi le cas d'autres personnages comme *Hank* qui fume des cigares, *Junior* qui tente d'acheter de l'alcool, *Skyler* qui fume alors qu'elle est enceinte ou *Marie* qui commet du vol par moment. 
 Cette idée d'être humain nuancé est une notion importante dans la série. C'est ce qui permet au spectateur de s'attacher à *Jesse*, par exemple, qui a peut-être commis des choses terribles, mais qui est foncièrement bon.
-Mais revenons donc à *Marie Schrader*. Il existe une idée selon laquelle elle agirait comme un miroir par rapport à *Walter*. Tandis que *Skyler* et *Hank* formeraient l'autre synergie du quatuor.
+
+### Le cas de Marie Schrader
+
+Mais revenons donc à *Marie Schrader*. Il existe une idée selon laquelleEn effet, à elle agirait comme un miroir par rapport à *Walter*. Tandis que *Skyler* et *Hank* formeraient l'autre synergie du quatuor.
 
 ![Skyler fume en étant enceinte](https://preview.redd.it/why-did-skyler-smoke-while-pregnant-is-it-because-shes-a-v0-xs2zmza3a85d1.jpeg?width=640&crop=smart&auto=webp&s=b39d548ff729199d19193f169dbc3bc8ad7540d5)
 
@@ -64,7 +67,6 @@ C'est donc une façon de répondre  de manière illégale et de s'adonner à une
 
 >[!Marie Gets Caught Stealing | Breaking Bad](https://www.youtube.com/watch?v=2-VzSXMWatc)
 
- 
 MAIS CE N'EST PAS TOUT 
 
 Cela permet également aux scénaristes de nous confronter aux réactions des autres protagonistes. Quand Skyler annonce à Walter que la tiare de Holly a été volé par Marie, Walter tente de prendre sa défense en insinuant que l'on peut parfois  faire certaines choses pour sa famille.
@@ -74,5 +76,15 @@ On peut aller plus loin, Marie n'est pas seulement kleptomane, elle est aussi my
 
 > "Mon Mari est astronaute, illustrateur, apiculteur, laveur de vitres J'ai un fils [...] trois enfants, [...] dix." 
 
-Ce rituel est symptomatique  du mal-être qui constitue Marie mais aussi Walter. Ils ne sont pas ce qu'ils voudraient être, insatisfait de leurs existence, ils cherchent donc tous deux à s'inventer une nouvelle identité.
+Ce rituel est symptomatique du mal-être qui constitue Marie mais aussi Walter. Ils ne sont pas ce qu'ils voudraient être, insatisfait de leurs existence, ils cherchent donc tous deux à s'inventer une nouvelle identité.
+
+# LES DETAILS CACHEES DE BREAKING BAD 
+
+## Introduction 
+
+Ce qui fait de Breaking Bad une des meilleures séries contemporaines, c'est l'attention portée au moindre détails : 
+* Easter-eggs
+* Particularités dans les scènes
+* Précisions dans les dialogus
+Autant d'élément que vous avez peut-être manqués, que j'ai tenté de rassembler.
 
