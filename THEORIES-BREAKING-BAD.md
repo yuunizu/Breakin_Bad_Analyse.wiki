@@ -1,4 +1,4 @@
-# L'ANALYSE D'UN PERSONNAGE COMPLEXE : WALTER WHITE
+# LES THEORIES SUR LA SERIE BREAKING BAD 
 
 Aujourd'hui, je souhaite vous parler d'un célèbre personnage de la série culte *Breaking Bad* et des théories lié à cette série . Un personnage qui prend l'urgence de vivre la vie qu'il veut malgré le peu de temps devant lui. Comme il le dit à la fin du 1er épisode de la série : 
 
