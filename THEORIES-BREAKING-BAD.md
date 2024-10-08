@@ -37,21 +37,26 @@ Pour notre plus grand désarroi, *Walter* descend *Mike* dans la saison 5. Alors
 Mais une scène qui soutient vraiment cette théorie des habitudes, c'est *Walter* qui vomit dans la saison 5 et qui place une serviette sous ses genoux, comme Gus dans la saison 4 quand il empoisonne tout le cartel. 
 
 Si l'on s'attarde un peu plus sur les deux scènes, on constate que Gus met la serviette avant de vomir de façon calme, alors que Walt la met après, d'une façon assez désordonnée. C'est donc pour moi une notion que les créateurs de la série veulent nous transmettre, disant que malgré ses efforts, *Walter* n'aura jamais le niveau de son ancien boss.
-!
-[Comparaison 2 scènes](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1-wdd-sBFsGFdjvu-fRsnRC4ws9g_FacXlyaSrbWRSJyB7GUbpZDOTUDPrPVj8k4w1U&usqp=CAU)
+
+![Comparaison 2 scènes](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO1-wdd-sBFsGFdjvu-fRsnRC4ws9g_FacXlyaSrbWRSJyB7GUbpZDOTUDPrPVj8k4w1U&usqp=CAU)
 
 ## TROISIEME THEORIE : La Kleptomanie de Marie 
 
 En effet, à certains moments de la série, Marie a un problème de Kleptomanie. 
 #### Pourquoi ?? 
 Qu'est ce que ça apporte au récit ? Premièrement, ça nous dépeint avec justesse l'être humain en nous montrant que personne n'est totalement bon ou mauvais.
-Ainsi si *Walter* "break bad", c'est aussi le cas d'autres personnages comme *Hank* qui fume des cigars, *Junior* qui tente d'acheter de l'alcool, Skyler qui fume alors qu'elle est enceinte ou *Marie* qui commet du vol Par moment. 
-Cette idée  d'être humain nuancé est une notion importante dans la série. C'est ce qui permet au spectateur de s'attacher à *Jesse*, par exemple, qui a peut-être commis des choses terribles, mais qui est foncièrement bon.
+Ainsi si *Walter* "break bad", c'est aussi le cas d'autres personnages comme *Hank* qui fume des cigares, *Junior* qui tente d'acheter de l'alcool, *Skyler* qui fume alors qu'elle est enceinte ou *Marie* qui commet du vol par moment. 
+Cette idée d'être humain nuancé est une notion importante dans la série. C'est ce qui permet au spectateur de s'attacher à *Jesse*, par exemple, qui a peut-être commis des choses terribles, mais qui est foncièrement bon.
 Mais revenons donc à *Marie Schrader*. Il existe une idée selon laquelle elle agirait comme un miroir par rapport à *Walter*. Tandis que *Skyler* et *Hank* formeraient l'autre synergie du quatuor.
-Alors que ces deux là sont assez justes. *Walter* et *Marie* ont des tendances plus destructrices et alors que *Walter* met le feu à la voiture d'un type qui lui a piqué sa place, *Marie* vole des chaussures dans un magasin à une vendeuse plus que désagréable. 
-C'est donc une façon de répondre  de manière illégale et de s'adonner à une vengeance personelle. 
-MAIS CE N'EST PAS TOUT 
-Cela permet également aux scénaristes de nous confronter aux réactions des autres protagonistes. Quand Skyler annonce à Walter que la tiare de Holly a été volé par Marie, Walter tente de prendre sa défense en insinuant que l'on peutparfois  faire certaines choses poursa famille.
-Skyler quand à elle, est intransigeante et inflexible  comme elle le sera avec Walter.
+![Skyler fume en étant enceinte](https://preview.redd.it/why-did-skyler-smoke-while-pregnant-is-it-because-shes-a-v0-xs2zmza3a85d1.jpeg?width=640&crop=smart&auto=webp&s=b39d548ff729199d19193f169dbc3bc8ad7540d5)
 
-On peut aller plus loin, Marie n'est pas seulement kleptomane, elle est aussi mythomane. Rappelez-vous, elle visite des maisons pour voler certaines objets. Mais quand elle est amenée à discuter avec les agents immobiliers, elle raconte  des gros craques "Mon Maari est astronaute, illustrateur, apiculteur, laveur de vitres J'ai un fils trois enfants, dix" Ce rituel est symptomatique  du mal-être qui constitue Marie mais aussi Walter Ils ne sont pas ce qu'ils vouraient être insatisfait de leurs existenceils cherchent donc tous deux à s'inventer une nouvelle identté
+Alors que ces deux là sont assez justes. *Walter* et *Marie* ont des tendances plus destructrices et alors que *Walter* met le feu à la voiture d'un type qui lui a piqué sa place, *Marie* vole des chaussures dans un magasin à une vendeuse plus que désagréable. 
+C'est donc une façon de répondre  de manière illégale] et de s'adonner à une vengeance personnelle. 
+MAIS CE N'EST PAS TOUT 
+
+Cela permet également aux scénaristes de nous confronter aux réactions des autres protagonistes. Quand Skyler annonce à Walter que la tiare de Holly a été volé par Marie, Walter tente de prendre sa défense en insinuant que l'on peut parfois  faire certaines choses pour sa famille.
+*Skyler* quand à elle, est intransigeante et inflexible  comme elle le sera avec Walter.
+
+On peut aller plus loin, Marie n'est pas seulement kleptomane, elle est aussi mythomane. Rappelez-vous, elle visite des maisons pour voler certaines objets. Mais quand elle est amenée à discuter avec les agents immobiliers, elle raconte des gros mensonges : 
+> "Mon Mari est astronaute, illustrateur, apiculteur, laveur de vitres J'ai un fils [...] trois enfants, [...] dix." 
+Ce rituel est symptomatique  du mal-être qui constitue Marie mais aussi Walter. Ils ne sont pas ce qu'ils voudraient être, insatisfait de leurs existence, ils cherchent donc tous deux à s'inventer une nouvelle identité
