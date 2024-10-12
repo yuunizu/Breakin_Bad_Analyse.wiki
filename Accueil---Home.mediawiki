@@ -2,35 +2,6 @@
 
 Bienvenue sur le wiki dédié à la série emblématique '''Breaking Bad'''. Ce projet explore la manière dont la série utilise des indices narratifs (foreshadowing) pour enrichir l'intrigue, développer les personnages, et vous montrez des détails subtile que vous avez peut-être manqués lors de votre premier visionnage. Cela va vous surprendre, c'est garanti.
 
-== Objectifs du Projet ==
+BONNE LECTURE
 
-* Étudier les exemples de foreshadowing dans ''Breaking Bad''.
-* Comprendre l'impact de ces éléments sur le développement narratif et psychologique des personnages.
-* Apporter des éclairages sur les scènes clés et révéler leurs significations profondes.
-
-== Contributeurs ==
-Nous, Younes et Kenji avons pris du plaisir a rédiger ce projet, qui j'espère vous plaira. Cela nous a pris beaucoup de temps, nous nous sommes organisé de sorte à pouvoir travailler chacun de notre coté malgré les problèmes au niveau du compte de Kenji.
-
-==Pré-requis==
-
-* Avoir vu ''Breaking Bad'' pour éviter tout spoil sous peine de gâcher l'expérience.
-
-== Comment Contribuer ==
-
-Nous encourageons tous les passionnés de ''Breaking Bad'' (comme nous haha) et d'analyse narrative à apporter leur contribution sans hésiter !! Si vous souhaitez partager des idées n'hésitez pas !
-
-== Contact ==
-
-Pour toute question ou suggestion, n'hésitez pas à nous contacter via discord yuunizu et kenjiroo
-
-Merci de votre visite et bonne exploration dans l'univers de ''Breaking Bad'' !
-
-== Références ==
-* [https://www.imdb.com/title/tt0903747/ Breaking Bad sur IMDb]
-* [https://www.rottentomatoes.com/tv/breaking_bad Breaking Bad sur Rotten Tomatoes]
-* https://www.netflix.com/fr/title/70143836 Breaking Bad sur Netflix]
-
-== Voir aussi ==
-* [https://fr.wikipedia.org/wiki/Breaking_Bad Breaking Bad sur Wikipédia]
-* [https://fr.wikipedia.org/wiki/Better_Call_Saul Better Call Saul sur Wikipédia]
-* [https://www.denofgeek.com/tv/better-call-saul-breaking-bad-timeline-explained/ Analyse des thèmes de Breaking Bad sur Den of Geek]
+[https://github.com/yuunizu/Breakin_Bad_Analyse/blob/main/wiki_images/tumblr_961b182b00dd13a98a088823d7d833e0_ab4ab25c_500%20(1).gif]
