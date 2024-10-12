@@ -14,7 +14,7 @@ Bienvenue sur le wiki dédié à la série emblématique '''Breaking Bad'''. Ce 
 * Jesse Pinkman
 * Récapitulatif des destins des personnages de Breaking Bad
 
-=== [https://github.com/yuunizu/Breakin_Bad_Analyse/wiki/LES-DETAILS-CACHES-DE-BREAKING-BAD Les détails cachés de Breaking Bad ===
+=== [https://github.com/yuunizu/Breakin_Bad_Analyse/wiki/LES-DETAILS-CACHES-DE-BREAKING-BAD Les détails cachés de Breaking Bad] ===
 
 * Introduction
 * Mr. Lambert
@@ -32,7 +32,7 @@ Bienvenue sur le wiki dédié à la série emblématique '''Breaking Bad'''. Ce 
 * TROISIÈME THEORIE : Marie Schrader, le miroir de Walter White
 
 
-=== [https://github.com/yuunizu/Breakin_Bad_Analyse/wiki/Top-10-des-meilleurs-''foreshadowing''-dans-''Breaking-Bad Top dix des meilleurs ''foreshadowing'' dans Breaking Bad] ===
+===[https://github.com/yuunizu/Breakin_Bad_Analyse/wiki/Top-10-des-meilleurs-''foreshadowing''-dans-''Breaking-Bad Top 10 des meilleurs ''foreshadowing dans Breaking Bad]===
 
 * 10 : 737 Down Over Albuquerque
 * 9 : Ted et le tapis
